@@ -2,46 +2,68 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Roboto, sans-serif;
+  font-family: "National Park", sans-serif;
 }
 body {
   background-color: #273c75;
 }
-li {
+body li {
   list-style: none;
 }
 .container {
-  max-width: 1024px;
+  max-width: 960px;
   width: 100%;
   margin: 0 auto;
+}
+@media (max-width:1023px) {
+  .container .container {
+    max-width: 80%;
+  }
+  .container .container .products {
+    grid-template-columns: repeat(2, 48.5%);
+    column-gap: 3%;
+  }
+}
+@media (max-width:760px) {
+  .container .products {
+    display: block;
+  }
+  .container .products .product-item {
+    margin-bottom: 32px;
+  }
 }
 header {
   background-color: #182C61;
   position: sticky;
   top: 0;
-  left: 0;
 }
 header .container {
-  display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 16px 0;
 }
-.menu {
-  display: flex;
+header .container .profile-icon {
+  display: block;
+  margin: 0 auto;
 }
-.menu li {
+header .container .menu {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0;
+  padding: 0;
+}
+header .container .menu li {
   font-weight: bold;
   margin-left: 24px;
 }
-.menu li a {
+header .container .menu li a {
   color: #fff;
   text-decoration: none;
 }
 section {
   padding: 56px 0;
 }
-.products {
+section .products {
   margin-top: 40px;
   display: grid;
   grid-template-columns: repeat(3, 32.66%);
@@ -49,11 +71,11 @@ section {
   row-gap: 4%;
   width: 100%;
 }
-.product-item img {
+section .products img {
   width: 100%;
   border-radius: 16px;
 }
-.product-button {
+section .product-button {
   display: block;
   background-color: #44bd32;
   color: #fff;
@@ -65,21 +87,4 @@ section {
 }
 .product-button:hover {
   background-color: #4cd137;
-}
-@media screen and (max-width: 1023px) {
-  .container {
-    max-width: 80%;
-  }
-  .products {
-    grid-template-columns: repeat(2, 48.5%);
-    column-gap: 3%;
-  }
-}
-@media screen and (max-width: 767px) {
-  .products {
-    display: block;
-  }
-  .product-item {
-    margin-bottom: 32px;
-  }
 }
