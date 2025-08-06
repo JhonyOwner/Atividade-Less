@@ -11,7 +11,7 @@ body li {
   list-style: none;
 }
 .container {
-  max-width: 960px;
+  max-width: 80%;
   width: 100%;
   margin: 0 auto;
 }
@@ -35,6 +35,8 @@ body li {
 header {
   background-color: #182C61;
   position: sticky;
+  width: 60%;
+  margin: 0 auto;
   top: 0;
   border-bottom-left-radius: 34px;
   border-bottom-right-radius: 34px;
@@ -110,4 +112,8 @@ footer {
   margin-bottom: 5px ;
   padding: 12px;
   background-color: #182C61;
+}
+footer .footer-container {
+  display: flex;
+  justify-content: space-evenly;
 }
