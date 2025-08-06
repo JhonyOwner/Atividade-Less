@@ -16,7 +16,7 @@
   font-family: "National Park", sans-serif;
 }
 body {
-  background-color: #273c75;
+  background-color: #003ab8;
 }
 body li {
   list-style: none;
@@ -44,7 +44,7 @@ body li {
   }
 }
 header {
-  background-color: #182C61;
+  background-color: #000a5f;
   position: sticky;
   max-width: 80%;
   margin: 0 auto;
@@ -121,14 +121,14 @@ section .product-button {
   text-decoration: none;
 }
 section .product-button:hover {
-  background-color: #182C61;
+  background-color: #000a5f;
   transition: all ease 0.2s;
   transform: scale(1.03);
 }
 footer {
   margin: 50px auto 5px auto;
   padding: 12px;
-  background-color: #182C61;
+  background-color: #000a5f;
   border-top-left-radius: 34px;
   border-top-right-radius: 34px;
   max-width: 80%;
